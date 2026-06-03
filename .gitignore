@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.a
+*.so
+vaccineMonitor
+
+# Editor/OS
+.DS_Store
+.vscode/
+*.swp
+*~
+
+test_files/countriesFile
+test_files/virusesFile
